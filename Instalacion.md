@@ -6,4 +6,4 @@
 `npm install`
 
 ## Instalación
-[Instalacion](Instalacion)
+[Instalación](Instalación)
